@@ -19,31 +19,31 @@
     "TypeScript": 1
   },
   "updated": "2026-12-16",
-  "package_downloads": 4326665,
+  "package_downloads": 4331403,
   "packages": {
     "jeremykenedy/filament-spotlight-2": 2873,
-    "jeremykenedy/laravel-blocker": 78312,
+    "jeremykenedy/laravel-blocker": 78419,
     "jeremykenedy/laravel-darkmode-toggle": 11,
-    "jeremykenedy/laravel-email-database-log": 20929,
-    "jeremykenedy/laravel-exception-notifier": 357048,
-    "jeremykenedy/laravel-https": 143591,
+    "jeremykenedy/laravel-email-database-log": 20973,
+    "jeremykenedy/laravel-exception-notifier": 357496,
+    "jeremykenedy/laravel-https": 143824,
     "jeremykenedy/laravel-ip-capture": 1,
-    "jeremykenedy/laravel-logger": 335947,
+    "jeremykenedy/laravel-logger": 336692,
     "jeremykenedy/laravel-notifications": 56,
     "jeremykenedy/laravel-observability": 5,
     "jeremykenedy/laravel-packagist": 280,
-    "jeremykenedy/laravel-phpinfo": 196980,
-    "jeremykenedy/laravel-roles": 947974,
-    "jeremykenedy/laravel-seedster": 1118,
-    "jeremykenedy/laravel-toast": 269,
+    "jeremykenedy/laravel-phpinfo": 197238,
+    "jeremykenedy/laravel-roles": 948776,
+    "jeremykenedy/laravel-seedster": 1134,
+    "jeremykenedy/laravel-toast": 271,
     "jeremykenedy/laravel-ui-kit": 435,
-    "jeremykenedy/laravel-users": 102321,
-    "jeremykenedy/laravel2step": 117680,
+    "jeremykenedy/laravel-users": 102410,
+    "jeremykenedy/laravel2step": 117810,
     "jeremykenedy/laravelpodcast": 112,
-    "jeremykenedy/slack": 1037302,
-    "jeremykenedy/slack-laravel": 837454,
+    "jeremykenedy/slack": 1038173,
+    "jeremykenedy/slack-laravel": 838188,
     "jeremykenedy/timezones": 21,
-    "jeremykenedy/uuid": 145946
+    "jeremykenedy/uuid": 146205
   },
   "publications": {
     "counts": {
@@ -248,7 +248,7 @@
             "channel": "github_release",
             "name": "fire-tv-ui",
             "repository": "jeremykenedy/fire-tv-ui",
-            "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.21.0"
+            "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.22.0"
           }
         ]
       },
@@ -1092,7 +1092,7 @@
         "url": "https://github.com/jeremykenedy/laravel-roles/releases/tag/v13.0.0"
       },
       "downloads": {
-        "count": 947974,
+        "count": 948776,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-roles"
       },
@@ -1142,7 +1142,7 @@
         "url": "https://github.com/jeremykenedy/laravel-logger/releases/tag/v12.0.0"
       },
       "downloads": {
-        "count": 335947,
+        "count": 336692,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-logger"
       },
@@ -1192,7 +1192,7 @@
         "url": "https://github.com/jeremykenedy/laravel-users/releases/tag/v6.0.1"
       },
       "downloads": {
-        "count": 102321,
+        "count": 102410,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-users"
       },
@@ -1288,7 +1288,7 @@
         "url": "https://github.com/jeremykenedy/laravel2step/releases/tag/v6.0.0"
       },
       "downloads": {
-        "count": 117680,
+        "count": 117810,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel2step"
       },
@@ -1430,7 +1430,7 @@
         "url": "https://github.com/jeremykenedy/laravel-exception-notifier/releases/tag/V5.0.0"
       },
       "downloads": {
-        "count": 357048,
+        "count": 357496,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-exception-notifier"
       },
@@ -1480,7 +1480,7 @@
         "url": "https://github.com/jeremykenedy/laravel-blocker/releases/tag/v7.0.0"
       },
       "downloads": {
-        "count": 78312,
+        "count": 78419,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-blocker"
       },
@@ -1530,7 +1530,7 @@
         "url": "https://github.com/jeremykenedy/laravel-phpinfo/releases/tag/v2.0.0"
       },
       "downloads": {
-        "count": 196980,
+        "count": 197238,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-phpinfo"
       },
@@ -1580,7 +1580,7 @@
         "url": "https://github.com/jeremykenedy/laravel-https/releases/tag/v3.0.0"
       },
       "downloads": {
-        "count": 143591,
+        "count": 143824,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-https"
       },
@@ -1672,7 +1672,7 @@
         "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases/tag/v4.8.2"
       },
       "downloads": {
-        "count": 766,
+        "count": 767,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases"
       },
@@ -1846,25 +1846,25 @@
       "name": "fire-tv-ui",
       "url": "https://github.com/jeremykenedy/fire-tv-ui",
       "title": "Fire Tv Ui",
-      "description": "Customizable Fire TV launcher with original HD icons, app focus controls, Plex card hiding, shared widget and card layouts, saved setups and appearance presets.",
+      "description": "Customizable Fire TV launcher with original HD icons, app focus controls, Plex card hiding, shared widget/card layouts, holiday scenes and Home app-button controls.",
       "category": "Creative graphics",
       "stack": "Java / Python / Shell",
-      "updated": "2026-11-16T02:59:33Z",
+      "updated": "2026-12-16T07:39:44Z",
       "stars": 7,
       "forks": 0,
       "license": "MIT",
       "branch": "main",
-      "commits": 204,
+      "commits": 206,
       "contributors": 1,
       "used_by": null,
-      "releases": 38,
+      "releases": 39,
       "latest_release": {
-        "tag": "v1.21.0",
-        "date": "2026-11-16T03:05:27Z",
-        "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.21.0"
+        "tag": "v1.22.0",
+        "date": "2026-12-16T07:47:10Z",
+        "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.22.0"
       },
       "downloads": {
-        "count": 794,
+        "count": 802,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-ui/releases"
       },
@@ -2309,7 +2309,7 @@
         "url": "https://github.com/jeremykenedy/twilight-hearth/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 105,
+        "count": 107,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/twilight-hearth/releases"
       },
@@ -2798,7 +2798,7 @@
         "url": "https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.0.1"
       },
       "downloads": {
-        "count": 48,
+        "count": 50,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/helios-lightfield/releases"
       },
@@ -2882,7 +2882,7 @@
         "url": "https://github.com/jeremykenedy/laravel-toast/releases/tag/v3.1.0"
       },
       "downloads": {
-        "count": 269,
+        "count": 271,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-toast"
       },
@@ -4273,5 +4273,5 @@
     "merged": 36,
     "open": 6
   },
-  "public_authored_commits": 29615
+  "public_authored_commits": 29617
 }

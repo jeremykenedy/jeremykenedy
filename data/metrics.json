@@ -1,12 +1,12 @@
 {
-  "original_repositories": 158,
+  "original_repositories": 160,
   "stars": 7025,
   "forks": 1978,
   "languages": {
-    "Python": 48,
     "PHP": 47,
+    "Python": 41,
+    "Java": 23,
     "JavaScript": 17,
-    "Java": 14,
     "HTML": 9,
     "Blade": 2,
     "CSS": 2,
@@ -18,44 +18,44 @@
     "Ruby": 1,
     "TypeScript": 1
   },
-  "updated": "2026-12-26",
-  "package_downloads": 4383640,
+  "updated": "2026-12-27",
+  "package_downloads": 4386089,
   "packages": {
     "jeremykenedy/filament-spotlight-2": 2873,
-    "jeremykenedy/laravel-blocker": 79612,
+    "jeremykenedy/laravel-blocker": 79662,
     "jeremykenedy/laravel-darkmode-toggle": 12,
-    "jeremykenedy/laravel-email-database-log": 21401,
-    "jeremykenedy/laravel-exception-notifier": 362554,
-    "jeremykenedy/laravel-https": 147042,
+    "jeremykenedy/laravel-email-database-log": 21410,
+    "jeremykenedy/laravel-exception-notifier": 362666,
+    "jeremykenedy/laravel-https": 147120,
     "jeremykenedy/laravel-ip-capture": 1,
-    "jeremykenedy/laravel-logger": 343690,
+    "jeremykenedy/laravel-logger": 344146,
     "jeremykenedy/laravel-notifications": 57,
     "jeremykenedy/laravel-observability": 5,
     "jeremykenedy/laravel-packagist": 280,
-    "jeremykenedy/laravel-phpinfo": 200710,
-    "jeremykenedy/laravel-roles": 956165,
-    "jeremykenedy/laravel-seedster": 1228,
-    "jeremykenedy/laravel-toast": 313,
-    "jeremykenedy/laravel-ui-kit": 531,
-    "jeremykenedy/laravel-users": 103224,
-    "jeremykenedy/laravel2step": 119170,
+    "jeremykenedy/laravel-phpinfo": 200784,
+    "jeremykenedy/laravel-roles": 956511,
+    "jeremykenedy/laravel-seedster": 1229,
+    "jeremykenedy/laravel-toast": 317,
+    "jeremykenedy/laravel-ui-kit": 548,
+    "jeremykenedy/laravel-users": 103241,
+    "jeremykenedy/laravel2step": 119225,
     "jeremykenedy/laravelpodcast": 112,
-    "jeremykenedy/slack": 1050251,
-    "jeremykenedy/slack-laravel": 844845,
+    "jeremykenedy/slack": 1050880,
+    "jeremykenedy/slack-laravel": 845369,
     "jeremykenedy/timezones": 21,
-    "jeremykenedy/uuid": 149543
+    "jeremykenedy/uuid": 149620
   },
   "publications": {
     "counts": {
       "packagist": 23,
       "npm": 1,
       "homebrew": 1,
-      "github_release_repositories": 99,
+      "github_release_repositories": 101,
       "github_packages": 0,
       "registry_listings": 25,
       "registry_projects": 25,
-      "additional_github_projects": 75,
-      "unique_projects": 100
+      "additional_github_projects": 77,
+      "unique_projects": 102
     },
     "projects": [
       {
@@ -87,7 +87,7 @@
             "channel": "github_release",
             "name": "aqua-surface-drift",
             "repository": "jeremykenedy/aqua-surface-drift",
-            "url": "https://github.com/jeremykenedy/aqua-surface-drift/releases/tag/v1.1.0"
+            "url": "https://github.com/jeremykenedy/aqua-surface-drift/releases/tag/v1.2.0"
           }
         ]
       },
@@ -120,7 +120,7 @@
             "channel": "github_release",
             "name": "blue-meridian",
             "repository": "jeremykenedy/blue-meridian",
-            "url": "https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.0.1"
+            "url": "https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.1.0"
           }
         ]
       },
@@ -131,7 +131,7 @@
             "channel": "github_release",
             "name": "canopy-drift",
             "repository": "jeremykenedy/canopy-drift",
-            "url": "https://github.com/jeremykenedy/canopy-drift/releases/tag/v1.1.0"
+            "url": "https://github.com/jeremykenedy/canopy-drift/releases/tag/v1.2.0"
           }
         ]
       },
@@ -242,7 +242,7 @@
             "channel": "github_release",
             "name": "earthbound-orbit",
             "repository": "jeremykenedy/earthbound-orbit",
-            "url": "https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.1.0"
           }
         ]
       },
@@ -265,6 +265,17 @@
             "name": "enamel-bloom",
             "repository": "jeremykenedy/enamel-bloom",
             "url": "https://github.com/jeremykenedy/enamel-bloom/releases/tag/v1.0.0"
+          }
+        ]
+      },
+      {
+        "repository": "jeremykenedy/facet-foundry",
+        "publications": [
+          {
+            "channel": "github_release",
+            "name": "facet-foundry",
+            "repository": "jeremykenedy/facet-foundry",
+            "url": "https://github.com/jeremykenedy/facet-foundry/releases/tag/v1.0.0"
           }
         ]
       },
@@ -314,7 +325,7 @@
             "channel": "github_release",
             "name": "fire-tv-toolkit",
             "repository": "jeremykenedy/fire-tv-toolkit",
-            "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases/tag/v4.28.0"
+            "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases/tag/v4.34.0"
           }
         ]
       },
@@ -325,7 +336,7 @@
             "channel": "github_release",
             "name": "fire-tv-ui",
             "repository": "jeremykenedy/fire-tv-ui",
-            "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.165.0"
+            "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.192.2"
           }
         ]
       },
@@ -336,7 +347,7 @@
             "channel": "github_release",
             "name": "firefly-grove",
             "repository": "jeremykenedy/firefly-grove",
-            "url": "https://github.com/jeremykenedy/firefly-grove/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/firefly-grove/releases/tag/v1.1.0"
           }
         ]
       },
@@ -380,7 +391,7 @@
             "channel": "github_release",
             "name": "grand-hearth",
             "repository": "jeremykenedy/grand-hearth",
-            "url": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.1.0"
           }
         ]
       },
@@ -413,7 +424,7 @@
             "channel": "github_release",
             "name": "hearth-presence",
             "repository": "jeremykenedy/hearth-presence",
-            "url": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.1.0"
+            "url": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.2.0"
           }
         ]
       },
@@ -424,7 +435,7 @@
             "channel": "github_release",
             "name": "helios-lightfield",
             "repository": "jeremykenedy/helios-lightfield",
-            "url": "https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.0.1"
+            "url": "https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.1.0"
           }
         ]
       },
@@ -435,7 +446,7 @@
             "channel": "github_release",
             "name": "ion-vault",
             "repository": "jeremykenedy/ion-vault",
-            "url": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.1.0"
           }
         ]
       },
@@ -446,7 +457,7 @@
             "channel": "github_release",
             "name": "jellyfish-drift",
             "repository": "jeremykenedy/jellyfish-drift",
-            "url": "https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.0.0"
+            "url": "https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.1.0"
           }
         ]
       },
@@ -490,7 +501,7 @@
             "channel": "github_release",
             "name": "koi-pond",
             "repository": "jeremykenedy/koi-pond",
-            "url": "https://github.com/jeremykenedy/koi-pond/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/koi-pond/releases/tag/v1.4.0"
           }
         ]
       },
@@ -895,7 +906,7 @@
             "channel": "github_release",
             "name": "lumen-breaker",
             "repository": "jeremykenedy/lumen-breaker",
-            "url": "https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.1.0"
           }
         ]
       },
@@ -950,7 +961,7 @@
             "channel": "github_release",
             "name": "nibbles-hd",
             "repository": "jeremykenedy/nibbles-hd",
-            "url": "https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.1.0"
           }
         ]
       },
@@ -972,7 +983,7 @@
             "channel": "github_release",
             "name": "orbital-console",
             "repository": "jeremykenedy/orbital-console",
-            "url": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.1.0"
           }
         ]
       },
@@ -1054,13 +1065,24 @@
         ]
       },
       {
+        "repository": "jeremykenedy/prismatic-ascent",
+        "publications": [
+          {
+            "channel": "github_release",
+            "name": "prismatic-ascent",
+            "repository": "jeremykenedy/prismatic-ascent",
+            "url": "https://github.com/jeremykenedy/prismatic-ascent/releases/tag/v1.0.0"
+          }
+        ]
+      },
+      {
         "repository": "jeremykenedy/pulse-circuit",
         "publications": [
           {
             "channel": "github_release",
             "name": "pulse-circuit",
             "repository": "jeremykenedy/pulse-circuit",
-            "url": "https://github.com/jeremykenedy/pulse-circuit/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/pulse-circuit/releases/tag/v1.1.0"
           }
         ]
       },
@@ -1071,7 +1093,7 @@
             "channel": "github_release",
             "name": "rain-on-glass",
             "repository": "jeremykenedy/rain-on-glass",
-            "url": "https://github.com/jeremykenedy/rain-on-glass/releases/tag/v1.1.0"
+            "url": "https://github.com/jeremykenedy/rain-on-glass/releases/tag/v1.2.0"
           }
         ]
       },
@@ -1082,7 +1104,7 @@
             "channel": "github_release",
             "name": "rainforest-cascade",
             "repository": "jeremykenedy/rainforest-cascade",
-            "url": "https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.1.0"
+            "url": "https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.2.0"
           }
         ]
       },
@@ -1115,7 +1137,7 @@
             "channel": "github_release",
             "name": "shark-passage",
             "repository": "jeremykenedy/shark-passage",
-            "url": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0"
           }
         ]
       },
@@ -1126,7 +1148,7 @@
             "channel": "github_release",
             "name": "signal-rain",
             "repository": "jeremykenedy/signal-rain",
-            "url": "https://github.com/jeremykenedy/signal-rain/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/signal-rain/releases/tag/v1.1.0"
           }
         ]
       },
@@ -1137,7 +1159,7 @@
             "channel": "github_release",
             "name": "skyburst-nocturne",
             "repository": "jeremykenedy/skyburst-nocturne",
-            "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.1.0"
           }
         ]
       },
@@ -1193,7 +1215,7 @@
             "channel": "github_release",
             "name": "slot-vision",
             "repository": "jeremykenedy/slot-vision",
-            "url": "https://github.com/jeremykenedy/slot-vision/releases/tag/v1.1.0"
+            "url": "https://github.com/jeremykenedy/slot-vision/releases/tag/v1.2.1"
           }
         ]
       },
@@ -1237,7 +1259,7 @@
             "channel": "github_release",
             "name": "starfield-drift",
             "repository": "jeremykenedy/starfield-drift",
-            "url": "https://github.com/jeremykenedy/starfield-drift/releases/tag/v1.1.0"
+            "url": "https://github.com/jeremykenedy/starfield-drift/releases/tag/v1.2.0"
           }
         ]
       },
@@ -1281,7 +1303,7 @@
             "channel": "github_release",
             "name": "vortex-spiral",
             "repository": "jeremykenedy/vortex-spiral",
-            "url": "https://github.com/jeremykenedy/vortex-spiral/releases/tag/v1.0.0"
+            "url": "https://github.com/jeremykenedy/vortex-spiral/releases/tag/v1.1.0"
           }
         ]
       },
@@ -1354,7 +1376,7 @@
       "stack": "PHP / Blade / Laravel",
       "updated": "2026-10-08T21:04:57Z",
       "stars": 1048,
-      "forks": 200,
+      "forks": 199,
       "license": "MIT",
       "branch": "master",
       "commits": 339,
@@ -1367,7 +1389,7 @@
         "url": "https://github.com/jeremykenedy/laravel-roles/releases/tag/v13.0.0"
       },
       "downloads": {
-        "count": 956165,
+        "count": 956511,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-roles"
       },
@@ -1417,7 +1439,7 @@
         "url": "https://github.com/jeremykenedy/laravel-logger/releases/tag/v12.0.0"
       },
       "downloads": {
-        "count": 343690,
+        "count": 344146,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-logger"
       },
@@ -1454,7 +1476,7 @@
       "stack": "PHP / Blade / Laravel",
       "updated": "2026-10-09T09:15:37Z",
       "stars": 457,
-      "forks": 116,
+      "forks": 117,
       "license": "MIT",
       "branch": "master",
       "commits": 291,
@@ -1467,7 +1489,7 @@
         "url": "https://github.com/jeremykenedy/laravel-users/releases/tag/v6.0.1"
       },
       "downloads": {
-        "count": 103224,
+        "count": 103241,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-users"
       },
@@ -1563,7 +1585,7 @@
         "url": "https://github.com/jeremykenedy/laravel2step/releases/tag/v6.0.0"
       },
       "downloads": {
-        "count": 119170,
+        "count": 119225,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel2step"
       },
@@ -1599,7 +1621,7 @@
       "category": "Established work",
       "stack": "PHP / JavaScript / Laravel",
       "updated": "2023-01-06T05:50:48Z",
-      "stars": 262,
+      "stars": 261,
       "forks": 102,
       "license": "MIT",
       "branch": "master",
@@ -1705,7 +1727,7 @@
         "url": "https://github.com/jeremykenedy/laravel-exception-notifier/releases/tag/V5.0.0"
       },
       "downloads": {
-        "count": 362554,
+        "count": 362666,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-exception-notifier"
       },
@@ -1755,7 +1777,7 @@
         "url": "https://github.com/jeremykenedy/laravel-blocker/releases/tag/v7.0.0"
       },
       "downloads": {
-        "count": 79612,
+        "count": 79662,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-blocker"
       },
@@ -1805,7 +1827,7 @@
         "url": "https://github.com/jeremykenedy/laravel-phpinfo/releases/tag/v2.0.0"
       },
       "downloads": {
-        "count": 200710,
+        "count": 200784,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-phpinfo"
       },
@@ -1855,7 +1877,7 @@
         "url": "https://github.com/jeremykenedy/laravel-https/releases/tag/v3.0.0"
       },
       "downloads": {
-        "count": 147042,
+        "count": 147120,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-https"
       },
@@ -1932,22 +1954,22 @@
       "description": "Set up ad-free screensavers, a better home screen, and the Alexa sleep fix.",
       "category": "TV and tooling",
       "stack": "Java / JavaScript / Shell",
-      "updated": "2026-12-26T17:57:37Z",
+      "updated": "2026-12-27T02:19:23Z",
       "stars": 8,
       "forks": 1,
       "license": "Apache-2.0",
       "branch": "main",
-      "commits": 187,
+      "commits": 198,
       "contributors": 3,
       "used_by": null,
-      "releases": 61,
+      "releases": 67,
       "latest_release": {
-        "tag": "v4.28.0",
-        "date": "2026-12-26T15:00:12Z",
-        "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases/tag/v4.28.0"
+        "tag": "v4.34.0",
+        "date": "2026-12-27T02:38:27Z",
+        "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases/tag/v4.34.0"
       },
       "downloads": {
-        "count": 1030,
+        "count": 1100,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases"
       },
@@ -2022,52 +2044,6 @@
       ]
     },
     {
-      "name": "PandaStatusOS",
-      "url": "https://github.com/jeremykenedy/PandaStatusOS",
-      "title": "PandaStatusOS",
-      "description": "Printer status firmware with live telemetry and a web interface in 24 languages.",
-      "category": "Embedded systems",
-      "stack": "ESP32 / C++ / Web UI",
-      "updated": "2026-09-27T04:43:51Z",
-      "stars": 5,
-      "forks": 0,
-      "license": "MIT",
-      "branch": "main",
-      "commits": 69,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.9.0",
-        "date": "2026-09-18T01:51:13Z",
-        "url": "https://github.com/jeremykenedy/PandaStatusOS/releases/tag/v1.9.0"
-      },
-      "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        },
-        {
-          "platform": "PATREON",
-          "url": "https://patreon.com/jeremykenedy"
-        },
-        {
-          "platform": "KO_FI",
-          "url": "https://ko-fi.com/jeremykenedy"
-        },
-        {
-          "platform": "CUSTOM",
-          "url": "https://www.paypal.com/paypalme/jeremykenedy"
-        },
-        {
-          "platform": "CUSTOM",
-          "url": "https://www.buymeacoffee.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "aquarium-live",
       "url": "https://github.com/jeremykenedy/aquarium-live",
       "title": "Aquarium Live",
@@ -2089,7 +2065,7 @@
         "url": "https://github.com/jeremykenedy/aquarium-live/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 236,
+        "count": 241,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/aquarium-live/releases"
       },
@@ -2121,25 +2097,25 @@
       "name": "fire-tv-ui",
       "url": "https://github.com/jeremykenedy/fire-tv-ui",
       "title": "Fire Tv Ui",
-      "description": "Customizable launcher for your TV.",
+      "description": "Fire TV and Android TV launcher with quick D-pad navigation, three Home layouts, four customizable app buttons, 63 screensavers, 31 loaders, custom icons, HDMI shortcuts, live TV and Plex.",
       "category": "Creative graphics",
       "stack": "Java / Python / Smali",
-      "updated": "2026-12-26T18:08:13Z",
+      "updated": "2026-12-27T08:44:43Z",
       "stars": 7,
       "forks": 0,
       "license": "MIT",
       "branch": "main",
-      "commits": 615,
+      "commits": 654,
       "contributors": 1,
       "used_by": null,
-      "releases": 260,
+      "releases": 293,
       "latest_release": {
-        "tag": "v1.165.0",
-        "date": "2026-12-26T14:46:05Z",
-        "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.165.0"
+        "tag": "v1.192.2",
+        "date": "2026-12-27T08:49:09Z",
+        "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.192.2"
       },
       "downloads": {
-        "count": 2412,
+        "count": 2711,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-ui/releases"
       },
@@ -2147,13 +2123,319 @@
       "funding": []
     },
     {
-      "name": "koi-pond",
-      "url": "https://github.com/jeremykenedy/koi-pond",
-      "title": "Koi Pond",
-      "description": "A living koi pond for your TV.",
-      "category": "Software and tools",
+      "name": "facet-foundry",
+      "url": "https://github.com/jeremykenedy/facet-foundry",
+      "title": "Facet Foundry",
+      "description": "A real-time 3D cube installation screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T02:05:30Z",
+      "stars": 0,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 2,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 1,
+      "latest_release": {
+        "tag": "v1.0.0",
+        "date": "2026-12-27T02:07:21Z",
+        "url": "https://github.com/jeremykenedy/facet-foundry/releases/tag/v1.0.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": []
+    },
+    {
+      "name": "prismatic-ascent",
+      "url": "https://github.com/jeremykenedy/prismatic-ascent",
+      "title": "Prismatic Ascent",
+      "description": "Iridescent soap bubble screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T02:04:39Z",
+      "stars": 0,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 2,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 1,
+      "latest_release": {
+        "tag": "v1.0.0",
+        "date": "2026-12-27T02:07:16Z",
+        "url": "https://github.com/jeremykenedy/prismatic-ascent/releases/tag/v1.0.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": []
+    },
+    {
+      "name": "slot-vision",
+      "url": "https://github.com/jeremykenedy/slot-vision",
+      "title": "Slot Vision",
+      "description": "Native 3D slot machine screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T01:51:16Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 14,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 4,
+      "latest_release": {
+        "tag": "v1.2.1",
+        "date": "2026-12-27T01:53:11Z",
+        "url": "https://github.com/jeremykenedy/slot-vision/releases/tag/v1.2.1"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "rainforest-cascade",
+      "url": "https://github.com/jeremykenedy/rainforest-cascade",
+      "title": "Rainforest Cascade",
+      "description": "A native 3D waterfall screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / GLSL",
+      "updated": "2026-12-27T01:43:24Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 6,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-27T01:45:44Z",
+        "url": "https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.2.0"
+      },
+      "downloads": {
+        "count": 74,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/rainforest-cascade/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "shark-passage",
+      "url": "https://github.com/jeremykenedy/shark-passage",
+      "title": "Shark Passage",
+      "description": "Native 3D shark screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T01:38:42Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 2,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:39:53Z",
+        "url": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "nibbles-hd",
+      "url": "https://github.com/jeremykenedy/nibbles-hd",
+      "title": "Nibbles Hd",
+      "description": "Offline autonomous snake screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:36:45Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 9,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:38:23Z",
+        "url": "https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 47,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/nibbles-hd/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "canopy-drift",
+      "url": "https://github.com/jeremykenedy/canopy-drift",
+      "title": "Canopy Drift",
+      "description": "A 3D forest screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / GLSL",
+      "updated": "2026-12-27T01:33:54Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 7,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-27T01:35:47Z",
+        "url": "https://github.com/jeremykenedy/canopy-drift/releases/tag/v1.2.0"
+      },
+      "downloads": {
+        "count": 79,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/canopy-drift/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "grand-hearth",
+      "url": "https://github.com/jeremykenedy/grand-hearth",
+      "title": "Grand Hearth",
+      "description": "Configurable fireplace screensaver for your TV.",
+      "category": "Creative graphics",
       "stack": "Python / Java / GLSL",
-      "updated": "2026-12-26T14:58:11Z",
+      "updated": "2026-12-27T01:32:22Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 2,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:33:39Z",
+        "url": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.1.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "hearth-presence",
+      "url": "https://github.com/jeremykenedy/hearth-presence",
+      "title": "Hearth Presence",
+      "description": "Offline fireplace screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / GLSL",
+      "updated": "2026-12-27T01:32:21Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 22,
+      "contributors": 2,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-27T01:33:53Z",
+        "url": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.2.0"
+      },
+      "downloads": {
+        "count": 87,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/hearth-presence/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "ion-vault",
+      "url": "https://github.com/jeremykenedy/ion-vault",
+      "title": "Ion Vault",
+      "description": "A reflective metal tunnel screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T01:31:03Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 5,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:32:01Z",
+        "url": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.1.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "skyburst-nocturne",
+      "url": "https://github.com/jeremykenedy/skyburst-nocturne",
+      "title": "Skyburst Nocturne",
+      "description": "GPU fireworks screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:28:52Z",
       "stars": 1,
       "forks": 0,
       "license": "Apache-2.0",
@@ -2161,11 +2443,479 @@
       "commits": 3,
       "contributors": 1,
       "used_by": null,
-      "releases": 1,
+      "releases": 2,
       "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-12-26T14:04:13Z",
-        "url": "https://github.com/jeremykenedy/koi-pond/releases/tag/v1.0.0"
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:29:53Z",
+        "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 68,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "helios-lightfield",
+      "url": "https://github.com/jeremykenedy/helios-lightfield",
+      "title": "Helios Lightfield",
+      "description": "Perspective light ribbon screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T01:28:05Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 7,
+      "contributors": 3,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:30:11Z",
+        "url": "https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 83,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/helios-lightfield/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "jellyfish-drift",
+      "url": "https://github.com/jeremykenedy/jellyfish-drift",
+      "title": "Jellyfish Drift",
+      "description": "Native 3D jellyfish screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T01:24:47Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 35,
+      "contributors": 2,
+      "used_by": null,
+      "releases": 4,
+      "latest_release": {
+        "tag": "v3.1.0",
+        "date": "2026-12-27T01:26:12Z",
+        "url": "https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.1.0"
+      },
+      "downloads": {
+        "count": 112,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/jellyfish-drift/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "pulse-circuit",
+      "url": "https://github.com/jeremykenedy/pulse-circuit",
+      "title": "Pulse Circuit",
+      "description": "A live 3D circuit screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / GLSL",
+      "updated": "2026-12-27T01:24:40Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 3,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:26:49Z",
+        "url": "https://github.com/jeremykenedy/pulse-circuit/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 95,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/pulse-circuit/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "signal-rain",
+      "url": "https://github.com/jeremykenedy/signal-rain",
+      "title": "Signal Rain",
+      "description": "Live digital rain for Fire TV and Android TV with independent glyph streams, depth, glow, camera movement and adjustable rendering detail.",
+      "category": "Software and tools",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T01:24:40Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 8,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:26:32Z",
+        "url": "https://github.com/jeremykenedy/signal-rain/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 77,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/signal-rain/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "vortex-spiral",
+      "url": "https://github.com/jeremykenedy/vortex-spiral",
+      "title": "Vortex Spiral",
+      "description": "A 3D tunnel screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:23:10Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 7,
+      "contributors": 3,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:24:30Z",
+        "url": "https://github.com/jeremykenedy/vortex-spiral/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 76,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/vortex-spiral/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "starfield-drift",
+      "url": "https://github.com/jeremykenedy/starfield-drift",
+      "title": "Starfield Drift",
+      "description": "A perspective starfield screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:23:06Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 10,
+      "contributors": 3,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-27T01:24:25Z",
+        "url": "https://github.com/jeremykenedy/starfield-drift/releases/tag/v1.2.0"
+      },
+      "downloads": {
+        "count": 94,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/starfield-drift/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "rain-on-glass",
+      "url": "https://github.com/jeremykenedy/rain-on-glass",
+      "title": "Rain On Glass",
+      "description": "Refractive rain screensaver with merging droplets, five rain types, four glass materials, Gaussian blur, custom backgrounds and remote controls for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:22:53Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 6,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-27T01:21:58Z",
+        "url": "https://github.com/jeremykenedy/rain-on-glass/releases/tag/v1.2.0"
+      },
+      "downloads": {
+        "count": 97,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/rain-on-glass/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "lumen-breaker",
+      "url": "https://github.com/jeremykenedy/lumen-breaker",
+      "title": "Lumen Breaker",
+      "description": "Offline autonomous brick-breaker screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:18:12Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 9,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:20:29Z",
+        "url": "https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.1.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "blue-meridian",
+      "url": "https://github.com/jeremykenedy/blue-meridian",
+      "title": "Blue Meridian",
+      "description": "Rotating satellite Earth screensaver with independent clouds, atmosphere, city lights, adjustable viewing distance, latitude, sunlight and rendering controls.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:17:02Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 5,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:18:30Z",
+        "url": "https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 84,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/blue-meridian/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "aqua-surface-drift",
+      "url": "https://github.com/jeremykenedy/aqua-surface-drift",
+      "title": "Aqua Surface Drift",
+      "description": "Continuous refractive water screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:16:52Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 7,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 3,
+      "latest_release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-27T01:18:18Z",
+        "url": "https://github.com/jeremykenedy/aqua-surface-drift/releases/tag/v1.2.0"
+      },
+      "downloads": {
+        "count": 88,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/aqua-surface-drift/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "earthbound-orbit",
+      "url": "https://github.com/jeremykenedy/earthbound-orbit",
+      "title": "Earthbound Orbit",
+      "description": "A real-time textured Earth screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / Shell",
+      "updated": "2026-12-27T01:15:42Z",
+      "stars": 2,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 5,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:17:37Z",
+        "url": "https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 98,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/earthbound-orbit/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "orbital-console",
+      "url": "https://github.com/jeremykenedy/orbital-console",
+      "title": "Orbital Console",
+      "description": "A moving spacecraft flightdeck and photographic Earth screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / GLSL",
+      "updated": "2026-12-27T01:15:42Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 5,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:17:39Z",
+        "url": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.1.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "firefly-grove",
+      "url": "https://github.com/jeremykenedy/firefly-grove",
+      "title": "Firefly Grove",
+      "description": "Firefly screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Python / Java / Shell",
+      "updated": "2026-12-27T01:13:19Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 5,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 2,
+      "latest_release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-27T01:15:22Z",
+        "url": "https://github.com/jeremykenedy/firefly-grove/releases/tag/v1.1.0"
+      },
+      "downloads": {
+        "count": 83,
+        "label": "Release downloads",
+        "url": "https://github.com/jeremykenedy/firefly-grove/releases"
+      },
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        }
+      ]
+    },
+    {
+      "name": "koi-pond",
+      "url": "https://github.com/jeremykenedy/koi-pond",
+      "title": "Koi Pond",
+      "description": "Offline Koi Pond screensaver for your TV.",
+      "category": "Creative graphics",
+      "stack": "Java / Python / GLSL",
+      "updated": "2026-12-26T23:57:09Z",
+      "stars": 1,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commits": 10,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 5,
+      "latest_release": {
+        "tag": "v1.4.0",
+        "date": "2026-12-26T23:58:16Z",
+        "url": "https://github.com/jeremykenedy/koi-pond/releases/tag/v1.4.0"
       },
       "downloads": null,
       "made_with_laravel": null,
@@ -2184,7 +2934,7 @@
       "category": "Software and tools",
       "stack": "Python / Java / Shell",
       "updated": "2026-12-25T23:35:40Z",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "license": "Apache-2.0",
       "branch": "main",
@@ -2327,66 +3077,6 @@
       ]
     },
     {
-      "name": "shark-passage",
-      "url": "https://github.com/jeremykenedy/shark-passage",
-      "title": "Shark Passage",
-      "description": "Sharks in motion.",
-      "category": "Software and tools",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T11:33:55Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 1,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-12-25T11:35:47Z",
-        "url": "https://github.com/jeremykenedy/shark-passage/releases/tag/v1.0.0"
-      },
-      "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "grand-hearth",
-      "url": "https://github.com/jeremykenedy/grand-hearth",
-      "title": "Grand Hearth",
-      "description": "Five fireside scenes.",
-      "category": "Software and tools",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T11:23:10Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 1,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-12-25T11:24:46Z",
-        "url": "https://github.com/jeremykenedy/grand-hearth/releases/tag/v1.0.0"
-      },
-      "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "pipe-foundry",
       "url": "https://github.com/jeremykenedy/pipe-foundry",
       "title": "Pipe Foundry",
@@ -2417,40 +3107,6 @@
       ]
     },
     {
-      "name": "vortex-spiral",
-      "url": "https://github.com/jeremykenedy/vortex-spiral",
-      "title": "Vortex Spiral",
-      "description": "An animated spiral-ribbon screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:28Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 6,
-      "contributors": 3,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-09T03:42:36Z",
-        "url": "https://github.com/jeremykenedy/vortex-spiral/releases/tag/v1.0.0"
-      },
-      "downloads": {
-        "count": 55,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/vortex-spiral/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "twilight-hearth",
       "url": "https://github.com/jeremykenedy/twilight-hearth",
       "title": "Twilight Hearth",
@@ -2472,7 +3128,7 @@
         "url": "https://github.com/jeremykenedy/twilight-hearth/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 137,
+        "count": 141,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/twilight-hearth/releases"
       },
@@ -2515,40 +3171,6 @@
       ]
     },
     {
-      "name": "starfield-drift",
-      "url": "https://github.com/jeremykenedy/starfield-drift",
-      "title": "Starfield Drift",
-      "description": "Animated starfield screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:23Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 9,
-      "contributors": 3,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.1.0",
-        "date": "2026-10-23T05:06:39Z",
-        "url": "https://github.com/jeremykenedy/starfield-drift/releases/tag/v1.1.0"
-      },
-      "downloads": {
-        "count": 72,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/starfield-drift/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "split-flap-drift",
       "url": "https://github.com/jeremykenedy/split-flap-drift",
       "title": "Split Flap Drift",
@@ -2570,7 +3192,7 @@
         "url": "https://github.com/jeremykenedy/split-flap-drift/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 67,
+        "count": 71,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/split-flap-drift/releases"
       },
@@ -2643,36 +3265,6 @@
       ]
     },
     {
-      "name": "slot-vision",
-      "url": "https://github.com/jeremykenedy/slot-vision",
-      "title": "Slot Vision",
-      "description": "Offline 3D slot machine screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:18Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 9,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.1.0",
-        "date": "2026-12-25T02:50:21Z",
-        "url": "https://github.com/jeremykenedy/slot-vision/releases/tag/v1.1.0"
-      },
-      "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "skycast-weather",
       "url": "https://github.com/jeremykenedy/skycast-weather",
       "title": "Skycast Weather",
@@ -2703,74 +3295,6 @@
       ]
     },
     {
-      "name": "skyburst-nocturne",
-      "url": "https://github.com/jeremykenedy/skyburst-nocturne",
-      "title": "Skyburst Nocturne",
-      "description": "Original animated fireworks screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:15Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 2,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-09T08:41:32Z",
-        "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.0.0"
-      },
-      "downloads": {
-        "count": 51,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "signal-rain",
-      "url": "https://github.com/jeremykenedy/signal-rain",
-      "title": "Signal Rain",
-      "description": "Animated abstract digital rain for Fire TV, Android TV, and Google TV.",
-      "category": "Software and tools",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:13Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 7,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-09T03:42:20Z",
-        "url": "https://github.com/jeremykenedy/signal-rain/releases/tag/v1.0.0"
-      },
-      "downloads": {
-        "count": 58,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/signal-rain/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "retro-flight",
       "url": "https://github.com/jeremykenedy/retro-flight",
       "title": "Retro Flight",
@@ -2792,111 +3316,9 @@
         "url": "https://github.com/jeremykenedy/retro-flight/releases/tag/v1.0.0"
       },
       "downloads": {
-        "count": 52,
+        "count": 55,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/retro-flight/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "rainforest-cascade",
-      "url": "https://github.com/jeremykenedy/rainforest-cascade",
-      "title": "Rainforest Cascade",
-      "description": "Three recorded waterfalls and an original animated sunrise garden, with offline TV playback and remote controls.",
-      "category": "Software and tools",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:10Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 5,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.1.0",
-        "date": "2026-10-16T11:29:28Z",
-        "url": "https://github.com/jeremykenedy/rainforest-cascade/releases/tag/v1.1.0"
-      },
-      "downloads": {
-        "count": 58,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/rainforest-cascade/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "rain-on-glass",
-      "url": "https://github.com/jeremykenedy/rain-on-glass",
-      "title": "Rain On Glass",
-      "description": "Refractive rain-on-glass screensaver with moving runoff, night and overcast city scenes, remote controls and offline credits for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:09Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 4,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.1.0",
-        "date": "2026-10-22T22:28:54Z",
-        "url": "https://github.com/jeremykenedy/rain-on-glass/releases/tag/v1.1.0"
-      },
-      "downloads": {
-        "count": 80,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/rain-on-glass/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "pulse-circuit",
-      "url": "https://github.com/jeremykenedy/pulse-circuit",
-      "title": "Pulse Circuit",
-      "description": "An animated geometric screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:49:08Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 2,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-09T08:49:36Z",
-        "url": "https://github.com/jeremykenedy/pulse-circuit/releases/tag/v1.0.0"
-      },
-      "downloads": {
-        "count": 73,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/pulse-circuit/releases"
       },
       "made_with_laravel": null,
       "funding": [
@@ -2958,7 +3380,7 @@
         "url": "https://github.com/jeremykenedy/prism-clock/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 46,
+        "count": 47,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/prism-clock/releases"
       },
@@ -2992,7 +3414,7 @@
         "url": "https://github.com/jeremykenedy/pipeworks-dream/releases/tag/v1.1.1"
       },
       "downloads": {
-        "count": 76,
+        "count": 78,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/pipeworks-dream/releases"
       },
@@ -3026,40 +3448,10 @@
         "url": "https://github.com/jeremykenedy/perseid-passage/releases/tag/v1.0.0"
       },
       "downloads": {
-        "count": 51,
+        "count": 53,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/perseid-passage/releases"
       },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "orbital-console",
-      "url": "https://github.com/jeremykenedy/orbital-console",
-      "title": "Orbital Console",
-      "description": "A view of an alien world from the flight deck.",
-      "category": "Software and tools",
-      "stack": "Python / Java / GLSL",
-      "updated": "2026-12-25T10:48:58Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 2,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-12-25T08:32:12Z",
-        "url": "https://github.com/jeremykenedy/orbital-console/releases/tag/v1.0.0"
-      },
-      "downloads": null,
       "made_with_laravel": null,
       "funding": [
         {
@@ -3099,40 +3491,6 @@
       ]
     },
     {
-      "name": "nibbles-hd",
-      "url": "https://github.com/jeremykenedy/nibbles-hd",
-      "title": "Nibbles Hd",
-      "description": "Original offline autonomous snake screensaver for TV, with smooth matte motion, native controls and no tracking.",
-      "category": "Creative graphics",
-      "stack": "Java / Python / Shell",
-      "updated": "2026-12-25T10:48:55Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 8,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-26T17:14:43Z",
-        "url": "https://github.com/jeremykenedy/nibbles-hd/releases/tag/v1.0.0"
-      },
-      "downloads": {
-        "count": 32,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/nibbles-hd/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "neon-corridor",
       "url": "https://github.com/jeremykenedy/neon-corridor",
       "title": "Neon Corridor",
@@ -3154,7 +3512,7 @@
         "url": "https://github.com/jeremykenedy/neon-corridor/releases/tag/v1.0.0"
       },
       "downloads": {
-        "count": 65,
+        "count": 66,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/neon-corridor/releases"
       },
@@ -3188,7 +3546,7 @@
         "url": "https://github.com/jeremykenedy/nebula-drift/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 77,
+        "count": 79,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/nebula-drift/releases"
       },
@@ -3231,36 +3589,6 @@
       ]
     },
     {
-      "name": "lumen-breaker",
-      "url": "https://github.com/jeremykenedy/lumen-breaker",
-      "title": "Lumen Breaker",
-      "description": "An offline autonomous brick-breaker screensaver with ceramic formations and real collisions.",
-      "category": "Creative graphics",
-      "stack": "Java / Python / Shell",
-      "updated": "2026-12-25T10:48:49Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 8,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-26T19:21:26Z",
-        "url": "https://github.com/jeremykenedy/lumen-breaker/releases/tag/v1.0.0"
-      },
-      "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "lagoon-glass",
       "url": "https://github.com/jeremykenedy/lagoon-glass",
       "title": "Lagoon Glass",
@@ -3291,40 +3619,6 @@
       ]
     },
     {
-      "name": "jellyfish-drift",
-      "url": "https://github.com/jeremykenedy/jellyfish-drift",
-      "title": "Jellyfish Drift",
-      "description": "Original illustrated jellyfish screensaver with dark and light water, adjustable movement, and an optional drifting clock.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:48:47Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 34,
-      "contributors": 2,
-      "used_by": null,
-      "releases": 3,
-      "latest_release": {
-        "tag": "v3.0.0",
-        "date": "2026-10-23T05:05:55Z",
-        "url": "https://github.com/jeremykenedy/jellyfish-drift/releases/tag/v3.0.0"
-      },
-      "downloads": {
-        "count": 88,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/jellyfish-drift/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "jellyfish-drift-v2",
       "url": "https://github.com/jeremykenedy/jellyfish-drift-v2",
       "title": "Jellyfish Drift V2",
@@ -3346,107 +3640,9 @@
         "url": "https://github.com/jeremykenedy/jellyfish-drift-v2/releases/tag/v2.0.0"
       },
       "downloads": {
-        "count": 37,
+        "count": 38,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/jellyfish-drift-v2/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "ion-vault",
-      "url": "https://github.com/jeremykenedy/ion-vault",
-      "title": "Ion Vault",
-      "description": "A flight through a polished steel tunnel.",
-      "category": "Software and tools",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:48:44Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 2,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-12-25T07:23:02Z",
-        "url": "https://github.com/jeremykenedy/ion-vault/releases/tag/v1.0.0"
-      },
-      "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "helios-lightfield",
-      "url": "https://github.com/jeremykenedy/helios-lightfield",
-      "title": "Helios Lightfield",
-      "description": "Animated OpenGL light sculpture screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:48:43Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 5,
-      "contributors": 3,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.0.1",
-        "date": "2026-10-10T01:23:39Z",
-        "url": "https://github.com/jeremykenedy/helios-lightfield/releases/tag/v1.0.1"
-      },
-      "downloads": {
-        "count": 64,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/helios-lightfield/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "hearth-presence",
-      "url": "https://github.com/jeremykenedy/hearth-presence",
-      "title": "Hearth Presence",
-      "description": "Offline recorded-fire TV screensaver with fixed-log wood flame heights, fireplace surrounds and remote controls.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / GLSL",
-      "updated": "2026-12-25T10:48:41Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 21,
-      "contributors": 2,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.1.0",
-        "date": "2026-10-26T12:56:40Z",
-        "url": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.1.0"
-      },
-      "downloads": {
-        "count": 66,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/hearth-presence/releases"
       },
       "made_with_laravel": null,
       "funding": [
@@ -3487,40 +3683,6 @@
       ]
     },
     {
-      "name": "firefly-grove",
-      "url": "https://github.com/jeremykenedy/firefly-grove",
-      "title": "Firefly Grove",
-      "description": "Animated firefly screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:48:38Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 4,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-09T02:26:26Z",
-        "url": "https://github.com/jeremykenedy/firefly-grove/releases/tag/v1.0.0"
-      },
-      "downloads": {
-        "count": 57,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/firefly-grove/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "fire-tv-aquarium",
       "url": "https://github.com/jeremykenedy/fire-tv-aquarium",
       "title": "Fire TV Aquarium",
@@ -3542,7 +3704,7 @@
         "url": "https://github.com/jeremykenedy/fire-tv-aquarium/releases/tag/v1.4.0"
       },
       "downloads": {
-        "count": 324,
+        "count": 335,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-aquarium/releases"
       },
@@ -3592,40 +3754,6 @@
         "url": "https://github.com/jeremykenedy/ember-bed/releases/tag/v1.0.0"
       },
       "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "earthbound-orbit",
-      "url": "https://github.com/jeremykenedy/earthbound-orbit",
-      "title": "Earthbound Orbit",
-      "description": "An animated Earth from space screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Java / Python / Shell",
-      "updated": "2026-12-25T10:48:34Z",
-      "stars": 2,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 2,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 1,
-      "latest_release": {
-        "tag": "v1.0.0",
-        "date": "2026-10-09T04:38:40Z",
-        "url": "https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.0.0"
-      },
-      "downloads": {
-        "count": 69,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/earthbound-orbit/releases"
-      },
       "made_with_laravel": null,
       "funding": [
         {
@@ -3686,7 +3814,7 @@
         "url": "https://github.com/jeremykenedy/contour-flow/releases/tag/v1.2.0"
       },
       "downloads": {
-        "count": 66,
+        "count": 71,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/contour-flow/releases"
       },
@@ -3750,7 +3878,7 @@
         "url": "https://github.com/jeremykenedy/cloud-drift-clock/releases/tag/v2.0.0"
       },
       "downloads": {
-        "count": 66,
+        "count": 69,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/cloud-drift-clock/releases"
       },
@@ -3793,74 +3921,6 @@
       ]
     },
     {
-      "name": "canopy-drift",
-      "url": "https://github.com/jeremykenedy/canopy-drift",
-      "title": "Canopy Drift",
-      "description": "Animated forest screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Java / Python / Shell",
-      "updated": "2026-12-25T10:48:24Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 6,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.1.0",
-        "date": "2026-10-23T05:06:12Z",
-        "url": "https://github.com/jeremykenedy/canopy-drift/releases/tag/v1.1.0"
-      },
-      "downloads": {
-        "count": 58,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/canopy-drift/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "blue-meridian",
-      "url": "https://github.com/jeremykenedy/blue-meridian",
-      "title": "Blue Meridian",
-      "description": "Rotating satellite Earth screensaver with drifting clouds, city lights and remote-friendly controls.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:48:23Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 4,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.0.1",
-        "date": "2026-10-26T02:16:07Z",
-        "url": "https://github.com/jeremykenedy/blue-meridian/releases/tag/v1.0.1"
-      },
-      "downloads": {
-        "count": 60,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/blue-meridian/releases"
-      },
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
       "name": "black-screen-dream",
       "url": "https://github.com/jeremykenedy/black-screen-dream",
       "title": "Black Screen Dream",
@@ -3882,40 +3942,6 @@
         "url": "https://github.com/jeremykenedy/black-screen-dream/releases/tag/v1.0.1"
       },
       "downloads": null,
-      "made_with_laravel": null,
-      "funding": [
-        {
-          "platform": "GITHUB",
-          "url": "https://github.com/jeremykenedy"
-        }
-      ]
-    },
-    {
-      "name": "aqua-surface-drift",
-      "url": "https://github.com/jeremykenedy/aqua-surface-drift",
-      "title": "Aqua Surface Drift",
-      "description": "Animated water surface screensaver for your TV.",
-      "category": "Creative graphics",
-      "stack": "Python / Java / Shell",
-      "updated": "2026-12-25T10:48:18Z",
-      "stars": 1,
-      "forks": 0,
-      "license": "Apache-2.0",
-      "branch": "main",
-      "commits": 6,
-      "contributors": 1,
-      "used_by": null,
-      "releases": 2,
-      "latest_release": {
-        "tag": "v1.1.0",
-        "date": "2026-10-23T05:06:39Z",
-        "url": "https://github.com/jeremykenedy/aqua-surface-drift/releases/tag/v1.1.0"
-      },
-      "downloads": {
-        "count": 59,
-        "label": "Release downloads",
-        "url": "https://github.com/jeremykenedy/aqua-surface-drift/releases"
-      },
       "made_with_laravel": null,
       "funding": [
         {
@@ -4006,7 +4032,7 @@
         "url": "https://github.com/jeremykenedy/fire-iptv/releases/tag/v1.2.0"
       },
       "downloads": {
-        "count": 84,
+        "count": 85,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-iptv/releases"
       },
@@ -4085,7 +4111,7 @@
         "url": "https://github.com/jeremykenedy/laravel-toast/releases/tag/v3.1.0"
       },
       "downloads": {
-        "count": 313,
+        "count": 317,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-toast"
       },
@@ -4135,7 +4161,7 @@
         "url": "https://github.com/jeremykenedy/laravel-ui-kit/releases/tag/v2.5.0"
       },
       "downloads": {
-        "count": 531,
+        "count": 548,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-ui-kit"
       },
@@ -4314,6 +4340,52 @@
       ]
     },
     {
+      "name": "PandaStatusOS",
+      "url": "https://github.com/jeremykenedy/PandaStatusOS",
+      "title": "PandaStatusOS",
+      "description": "Printer status firmware with live telemetry and a web interface in 24 languages.",
+      "category": "Embedded systems",
+      "stack": "ESP32 / C++ / Web UI",
+      "updated": "2026-09-27T04:43:51Z",
+      "stars": 5,
+      "forks": 0,
+      "license": "MIT",
+      "branch": "main",
+      "commits": 69,
+      "contributors": 1,
+      "used_by": null,
+      "releases": 1,
+      "latest_release": {
+        "tag": "v1.9.0",
+        "date": "2026-09-18T01:51:13Z",
+        "url": "https://github.com/jeremykenedy/PandaStatusOS/releases/tag/v1.9.0"
+      },
+      "downloads": null,
+      "made_with_laravel": null,
+      "funding": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/jeremykenedy"
+        },
+        {
+          "platform": "PATREON",
+          "url": "https://patreon.com/jeremykenedy"
+        },
+        {
+          "platform": "KO_FI",
+          "url": "https://ko-fi.com/jeremykenedy"
+        },
+        {
+          "platform": "CUSTOM",
+          "url": "https://www.paypal.com/paypalme/jeremykenedy"
+        },
+        {
+          "platform": "CUSTOM",
+          "url": "https://www.buymeacoffee.com/jeremykenedy"
+        }
+      ]
+    },
+    {
       "name": "laravel-darkmode-toggle",
       "url": "https://github.com/jeremykenedy/laravel-darkmode-toggle",
       "title": "Dark Mode Toggle",
@@ -4431,12 +4503,12 @@
         "url": "https://github.com/jeremykenedy/claude-rules-mcp-server/releases/tag/v1.0.0"
       },
       "downloads": {
-        "count": 430,
+        "count": 433,
         "label": "npm downloads",
         "period": "18mo",
         "url": "https://www.npmjs.com/package/claude-rules-mcp",
-        "start": "2025-06-27",
-        "end": "2026-12-27"
+        "start": "2025-06-28",
+        "end": "2026-12-28"
       },
       "made_with_laravel": null,
       "funding": [
@@ -5272,5 +5344,5 @@
     "merged": 36,
     "open": 6
   },
-  "public_authored_commits": 30136
+  "public_authored_commits": 30232
 }

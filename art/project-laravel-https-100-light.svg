@@ -21,7 +21,7 @@
 <text x="7" y="257" font-size="9.5" fill="#526176" font-weight="400" >Commits</text>
 <text x="93" y="257" font-size="10.5" fill="#0f172a" font-weight="600" text-anchor="end">36</text>
 <text x="7" y="274" font-size="9.5" fill="#526176" font-weight="400" >Used by</text>
-<text x="93" y="274" font-size="10.5" fill="#0f172a" font-weight="600" text-anchor="end">478</text>
+<text x="93" y="274" font-size="10.5" fill="#0f172a" font-weight="600" text-anchor="end">479</text>
 <text x="7" y="294" font-size="8.5" fill="#0f172a" font-weight="500" >Latest v3.0.0</text>
 <text x="7" y="310" font-size="8" fill="#526176" font-weight="400" >Updated 2026-10-08</text>
 <rect x="7" y="322" width="86" height="20" rx="5" fill="#f8fafc" stroke="#e5e7eb" />

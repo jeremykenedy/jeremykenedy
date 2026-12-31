@@ -18,32 +18,32 @@
     "Ruby": 1,
     "TypeScript": 1
   },
-  "updated": "2026-12-30",
-  "package_downloads": 4400301,
+  "updated": "2026-12-31",
+  "package_downloads": 4404593,
   "packages": {
     "jeremykenedy/filament-spotlight-2": 2873,
-    "jeremykenedy/laravel-blocker": 79895,
+    "jeremykenedy/laravel-blocker": 80054,
     "jeremykenedy/laravel-darkmode-toggle": 12,
-    "jeremykenedy/laravel-email-database-log": 21497,
-    "jeremykenedy/laravel-exception-notifier": 364089,
-    "jeremykenedy/laravel-https": 147730,
+    "jeremykenedy/laravel-email-database-log": 21611,
+    "jeremykenedy/laravel-exception-notifier": 364505,
+    "jeremykenedy/laravel-https": 147948,
     "jeremykenedy/laravel-ip-capture": 1,
-    "jeremykenedy/laravel-logger": 345485,
-    "jeremykenedy/laravel-notifications": 57,
+    "jeremykenedy/laravel-logger": 345922,
+    "jeremykenedy/laravel-notifications": 58,
     "jeremykenedy/laravel-observability": 5,
     "jeremykenedy/laravel-packagist": 280,
-    "jeremykenedy/laravel-phpinfo": 201503,
-    "jeremykenedy/laravel-roles": 958726,
-    "jeremykenedy/laravel-seedster": 1244,
+    "jeremykenedy/laravel-phpinfo": 201752,
+    "jeremykenedy/laravel-roles": 959410,
+    "jeremykenedy/laravel-seedster": 1251,
     "jeremykenedy/laravel-toast": 317,
-    "jeremykenedy/laravel-ui-kit": 576,
-    "jeremykenedy/laravel-users": 103649,
-    "jeremykenedy/laravel2step": 119480,
+    "jeremykenedy/laravel-ui-kit": 583,
+    "jeremykenedy/laravel-users": 103713,
+    "jeremykenedy/laravel2step": 119656,
     "jeremykenedy/laravelpodcast": 112,
-    "jeremykenedy/slack": 1054205,
-    "jeremykenedy/slack-laravel": 848322,
+    "jeremykenedy/slack": 1054974,
+    "jeremykenedy/slack-laravel": 849085,
     "jeremykenedy/timezones": 21,
-    "jeremykenedy/uuid": 150222
+    "jeremykenedy/uuid": 150450
   },
   "publications": {
     "counts": {
@@ -1389,7 +1389,7 @@
         "url": "https://github.com/jeremykenedy/laravel-roles/releases/tag/v13.0.0"
       },
       "downloads": {
-        "count": 958726,
+        "count": 959410,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-roles"
       },
@@ -1439,7 +1439,7 @@
         "url": "https://github.com/jeremykenedy/laravel-logger/releases/tag/v12.0.0"
       },
       "downloads": {
-        "count": 345485,
+        "count": 345922,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-logger"
       },
@@ -1489,7 +1489,7 @@
         "url": "https://github.com/jeremykenedy/laravel-users/releases/tag/v6.0.1"
       },
       "downloads": {
-        "count": 103649,
+        "count": 103713,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-users"
       },
@@ -1585,7 +1585,7 @@
         "url": "https://github.com/jeremykenedy/laravel2step/releases/tag/v6.0.0"
       },
       "downloads": {
-        "count": 119480,
+        "count": 119656,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel2step"
       },
@@ -1727,7 +1727,7 @@
         "url": "https://github.com/jeremykenedy/laravel-exception-notifier/releases/tag/V5.0.0"
       },
       "downloads": {
-        "count": 364089,
+        "count": 364505,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-exception-notifier"
       },
@@ -1777,7 +1777,7 @@
         "url": "https://github.com/jeremykenedy/laravel-blocker/releases/tag/v7.0.0"
       },
       "downloads": {
-        "count": 79895,
+        "count": 80054,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-blocker"
       },
@@ -1827,7 +1827,7 @@
         "url": "https://github.com/jeremykenedy/laravel-phpinfo/releases/tag/v2.0.0"
       },
       "downloads": {
-        "count": 201503,
+        "count": 201752,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-phpinfo"
       },
@@ -1877,7 +1877,7 @@
         "url": "https://github.com/jeremykenedy/laravel-https/releases/tag/v3.0.0"
       },
       "downloads": {
-        "count": 147730,
+        "count": 147948,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-https"
       },
@@ -1969,7 +1969,7 @@
         "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases/tag/v4.34.0"
       },
       "downloads": {
-        "count": 1134,
+        "count": 1145,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-toolkit/releases"
       },
@@ -2065,7 +2065,7 @@
         "url": "https://github.com/jeremykenedy/aquarium-live/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 252,
+        "count": 254,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/aquarium-live/releases"
       },
@@ -2115,7 +2115,7 @@
         "url": "https://github.com/jeremykenedy/fire-tv-ui/releases/tag/v1.192.2"
       },
       "downloads": {
-        "count": 2792,
+        "count": 2819,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-ui/releases"
       },
@@ -2386,7 +2386,7 @@
         "url": "https://github.com/jeremykenedy/hearth-presence/releases/tag/v1.2.0"
       },
       "downloads": {
-        "count": 101,
+        "count": 104,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/hearth-presence/releases"
       },
@@ -2450,7 +2450,7 @@
         "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 75,
+        "count": 77,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/skyburst-nocturne/releases"
       },
@@ -2820,7 +2820,7 @@
         "url": "https://github.com/jeremykenedy/earthbound-orbit/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 111,
+        "count": 112,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/earthbound-orbit/releases"
       },
@@ -3128,7 +3128,7 @@
         "url": "https://github.com/jeremykenedy/twilight-hearth/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 145,
+        "count": 147,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/twilight-hearth/releases"
       },
@@ -3192,7 +3192,7 @@
         "url": "https://github.com/jeremykenedy/split-flap-drift/releases/tag/v1.1.0"
       },
       "downloads": {
-        "count": 76,
+        "count": 78,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/split-flap-drift/releases"
       },
@@ -3704,7 +3704,7 @@
         "url": "https://github.com/jeremykenedy/fire-tv-aquarium/releases/tag/v1.4.0"
       },
       "downloads": {
-        "count": 372,
+        "count": 373,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-tv-aquarium/releases"
       },
@@ -4032,7 +4032,7 @@
         "url": "https://github.com/jeremykenedy/fire-iptv/releases/tag/v1.2.0"
       },
       "downloads": {
-        "count": 104,
+        "count": 107,
         "label": "Release downloads",
         "url": "https://github.com/jeremykenedy/fire-iptv/releases"
       },
@@ -4061,7 +4061,7 @@
         "url": "https://github.com/jeremykenedy/laravel-notifications/releases/tag/v3.0.0"
       },
       "downloads": {
-        "count": 57,
+        "count": 58,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-notifications"
       },
@@ -4161,7 +4161,7 @@
         "url": "https://github.com/jeremykenedy/laravel-ui-kit/releases/tag/v2.5.0"
       },
       "downloads": {
-        "count": 576,
+        "count": 583,
         "label": "Packagist downloads",
         "url": "https://packagist.org/packages/jeremykenedy/laravel-ui-kit"
       },
@@ -4507,8 +4507,8 @@
         "label": "npm downloads",
         "period": "18mo",
         "url": "https://www.npmjs.com/package/claude-rules-mcp",
-        "start": "2025-06-30",
-        "end": "2026-12-31"
+        "start": "2025-07-01",
+        "end": "2027-01-01"
       },
       "made_with_laravel": null,
       "funding": [
@@ -5344,5 +5344,5 @@
     "merged": 36,
     "open": 6
   },
-  "public_authored_commits": 30232
+  "public_authored_commits": 30233
 }
